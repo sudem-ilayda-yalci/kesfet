@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keşfet — Makale</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="article.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="header-link">
+                <p class="logo-text">KEŞFET</p>
+                <p class="logo-slogan"><em>Dünyayı Keşfet, Tarzını Belirle.</em></p>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <ul class="nav-links">
+                <li><a href="category.html?cat=gundem"   data-cat="gundem">Gündem</a></li>
+                <li><a href="category.html?cat=spor"     data-cat="spor">Spor</a></li>
+                <li><a href="category.html?cat=dunyadan" data-cat="dunyadan">Dünyadan</a></li>
+                <li><a href="category.html?cat=ekonomi"  data-cat="ekonomi">Ekonomi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Article Hero -->
+    <div class="article-hero" id="articleHero">
+        <div class="hero-img-wrap">
+            <img id="heroImg" src="" alt="" class="hero-img">
+        </div>
+        <div class="hero-overlay">
+            <div class="container">
+                <span class="hero-cat" id="heroCat"></span>
+                <h1 class="hero-title" id="heroTitle"></h1>
+                <div class="hero-meta">
+                    <span id="heroDate"></span>
+                    <span class="meta-sep">·</span>
+                    <span id="heroRead"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article class="article-body">
+        <div class="article-inner">
+            <a id="backLink" href="#" class="article-back">← Kategoriye Dön</a>
+            <div class="article-text" id="articleText">
+                <!-- populated by article.js -->
+            </div>
+        </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="related-section" id="relatedSection">
+        <div class="container">
+            <h2 class="section-title">İlgili Haberler</h2>
+            <div class="news-grid" id="relatedGrid">
+                <!-- populated by article.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <p class="footer-logo">KEŞFET</p>
+                    <p class="footer-slogan"><em>Dünyayı Keşfet, Tarzını Belirle.</em></p>
+                </div>
+                <div class="footer-contact">
+                    <h3>İletişim</h3>
+                    <a href="mailto:kesfetofficial@gmail.com">kesfetofficial@gmail.com</a>
+                </div>
+                <div class="footer-social">
+                    <h3>Sosyal Medya</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/2.sayfaofficial" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Keşfet. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="article.js"></script>
+</body>
+</html>
